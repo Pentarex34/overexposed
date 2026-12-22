@@ -1,0 +1,19 @@
+{
+  "name": "overexposed",
+  "version": "1.0.0",
+  "description": "See what a stranger can work out from your own photos, then get covered copies you can post.",
+  "author": {
+    "name": "Pentarex34"
+  },
+  "homepage": "https://github.com/Pentarex34/overexposed",
+  "repository": "https://github.com/Pentarex34/overexposed",
+  "license": "MIT",
+  "keywords": [
+    "privacy",
+    "photos",
+    "metadata",
+    "opsec",
+    "redaction",
+    "agent-skill"
+  ]
+}

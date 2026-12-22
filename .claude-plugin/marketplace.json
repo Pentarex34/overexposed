@@ -1,0 +1,14 @@
+{
+  "name": "overexposed",
+  "owner": {
+    "name": "Pentarex34"
+  },
+  "description": "See what a stranger can work out from your own photos, then get covered copies you can post.",
+  "plugins": [
+    {
+      "name": "overexposed",
+      "source": "./",
+      "description": "See what a stranger can work out from your own photos, then get covered copies you can post."
+    }
+  ]
+}

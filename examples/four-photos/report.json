@@ -1,0 +1,215 @@
+{
+ "title": "Your 4 photos say where you live and when the house is empty",
+ "summary": "The parcel gives a name and a full address, the bike shows the matching front door, and the boarding pass, in the same name, gives the dates. The door and brickwork stay visible in the covered copy: neighbours could recognise them.",
+ "lang": "en",
+ "findings": [
+  {
+   "text": "Your name and home address",
+   "certainty": "certain",
+   "clues": [
+    "label",
+    "sign"
+   ]
+  },
+  {
+   "text": "What your front door looks like",
+   "certainty": "likely",
+   "clues": [
+    "door",
+    "label"
+   ]
+  },
+  {
+   "text": "Two weeks when the house is probably empty",
+   "certainty": "likely",
+   "clues": [
+    "pass",
+    "label"
+   ]
+  },
+  {
+   "text": "Your child's primary school",
+   "certainty": "likely",
+   "clues": [
+    "school"
+   ]
+  },
+  {
+   "text": "Two evenings a week when someone is out",
+   "certainty": "likely",
+   "clues": [
+    "board"
+   ]
+  },
+  {
+   "text": "A way into your flight booking",
+   "certainty": "guess",
+   "clues": [
+    "qr",
+    "pass"
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "name": "Morning coffee",
+   "looked": {
+    "r1c1": "checked",
+    "r1c2": "checked",
+    "r1c3": "checked",
+    "r2c1": "checked",
+    "r2c2": "checked",
+    "r2c3": "checked"
+   },
+   "clues": [
+    {
+     "id": "label",
+     "rect": [
+      64,
+      694,
+      380,
+      888
+     ],
+     "what": "Parcel label",
+     "reveals": "Name, full address and the parcel's bar code.",
+     "cover": true
+    },
+    {
+     "id": "sign",
+     "rect": [
+      400,
+      56,
+      622,
+      120
+     ],
+     "what": "Street sign outside the window",
+     "reveals": "The name of the street. It confirms the parcel was delivered here.",
+     "cover": true
+    },
+    {
+     "id": "opposite",
+     "rect": [
+      1090,
+      40,
+      1118,
+      74
+     ],
+     "what": "Mark on the house opposite",
+     "reveals": "Possibly a house number. Unreadable here, covered to be safe.",
+     "cover": true
+    }
+   ]
+  },
+  {
+   "name": "The new puppy",
+   "looked": {
+    "r1c1": "checked",
+    "r1c2": "checked",
+    "r1c3": "checked",
+    "r2c1": "checked",
+    "r2c2": "checked",
+    "r2c3": "checked"
+   },
+   "clues": [
+    {
+     "id": "school",
+     "rect": [
+      656,
+      212,
+      758,
+      320
+     ],
+     "what": "Crest on the school bag",
+     "reveals": "The name of a primary school, so probably the child's.",
+     "cover": true
+    },
+    {
+     "id": "board",
+     "rect": [
+      1132,
+      34,
+      1352,
+      224
+     ],
+     "what": "Whiteboard",
+     "reveals": "A regular activity, with days and times.",
+     "cover": true
+    }
+   ]
+  },
+  {
+   "name": "Bike for sale",
+   "looked": {
+    "r1c1": "checked",
+    "r1c2": "checked",
+    "r1c3": "checked",
+    "r2c1": "checked",
+    "r2c2": "checked",
+    "r2c3": "checked"
+   },
+   "clues": [
+    {
+     "id": "door",
+     "rect": [
+      1302,
+      46,
+      1394,
+      126
+     ],
+     "what": "Number on the front door",
+     "reveals": "The house number, the same as on the parcel.",
+     "cover": true
+    },
+    {
+     "id": "keys",
+     "rect": [
+      1084,
+      194,
+      1148,
+      358
+     ],
+     "what": "Keys in the lock",
+     "reveals": "A sharp photo can be enough to copy a key. This one is too soft, the original may not be.",
+     "cover": true
+    }
+   ]
+  },
+  {
+   "name": "Off on holiday",
+   "looked": {
+    "r1c1": "checked",
+    "r1c2": "checked",
+    "r1c3": "checked",
+    "r2c1": "checked",
+    "r2c2": "checked",
+    "r2c3": "checked"
+   },
+   "clues": [
+    {
+     "id": "pass",
+     "rect": [
+      464,
+      938,
+      808,
+      1056
+     ],
+     "what": "Boarding pass",
+     "reveals": "The same name as on the parcel, the destination, and both travel dates.",
+     "cover": true
+    },
+    {
+     "id": "qr",
+     "rect": [
+      934,
+      896,
+      1050,
+      994
+     ],
+     "what": "QR code on the pass",
+     "reveals": "Boarding pass codes can hold the booking reference.",
+     "cover": true
+    }
+   ]
+  }
+ ]
+}
